@@ -1,0 +1,170 @@
+# =====================================
+# Android Studio / IntelliJ IDEA
+# =====================================
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/caches/
+.idea/libraries/
+.idea/shelf/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/.name
+.idea/compiler.xml
+.idea/copyright/
+.idea/encodings.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/scopes/
+.idea/dictionaries/
+.idea/vcs.xml
+.idea/jsLibraryMappings.xml
+.idea/datasources.xml
+.idea/dataSources.ids
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+.idea/uiDesigner.xml
+.idea/assetWizardSettings.xml
+.idea/gradle.xml
+.idea/jarRepositories.xml
+.idea/navEditor.xml
+.navigation/
+captures/
+*~
+*.swp
+
+# =====================================
+# Gradle
+# =====================================
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# =====================================
+# Local Configuration
+# =====================================
+local.properties
+**/local.properties
+
+# =====================================
+# Android
+# =====================================
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+**/out/
+proguard/
+.cxx/
+.externalNativeBuild/
+
+# =====================================
+# Kotlin
+# =====================================
+*.kotlin_module
+.kotlin/
+
+# =====================================
+# Xcode / iOS
+# =====================================
+iosMobile/**/*.xcodeproj/*
+!iosMobile/**/*.xcodeproj/project.pbxproj
+!iosMobile/**/*.xcodeproj/xcshareddata/
+iosMobile/**/*.xcworkspace/*
+!iosMobile/**/*.xcworkspace/contents.xcworkspacedata
+!iosMobile/**/*.xcworkspace/xcshareddata/
+iosMobile/**/xcuserdata/
+iosMobile/**/*.xcuserstate
+iosMobile/**/xcshareddata/WorkspaceSettings.xcsettings
+iosMobile/**/*.xcscheme
+iosMobile/**/DerivedData/
+iosMobile/**/*.moved-aside
+iosMobile/**/*.pbxuser
+iosMobile/**/*.mode1v3
+iosMobile/**/*.mode2v3
+iosMobile/**/*.perspectivev3
+iosMobile/**/!default.pbxuser
+iosMobile/**/!default.mode1v3
+iosMobile/**/!default.mode2v3
+iosMobile/**/!default.perspectivev3
+
+# CocoaPods
+iosMobile/**/Pods/
+iosMobile/**/Podfile.lock
+
+# Carthage
+iosMobile/**/Carthage/Build/
+
+# Swift Package Manager
+iosMobile/**/.build/
+iosMobile/**/Package.resolved
+
+# iOS App Packaging
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# =====================================
+# macOS
+# =====================================
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# =====================================
+# Windows
+# =====================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =====================================
+# Linux
+# =====================================
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =====================================
+# IDE / Editors
+# =====================================
+*.sublime-workspace
+*.sublime-project
+.vscode/
+*.code-workspace
+.fleet/
+
+# =====================================
+# Testing
+# =====================================
+coverage/
+*.gcno
+*.gcda
+*.gcov
+
+# =====================================
+# Misc
+# =====================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+.env
+.env.local
